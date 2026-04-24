@@ -1,0 +1,18 @@
+body{
+    background-color: rgb(255, 204, 127);
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+    color: darkorange;
+    text-align: center;
+}
+h2{
+    background-color: chocolate;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: justify;
+}
+p{
+    color: rgb(138, 82, 30);
+    text-align: justify;
+    font-size: 20px;
+}
